@@ -40,28 +40,48 @@
     });
   }
 
-  /* ---------- Nav border on scroll ---------- */
-  var onScroll = function () {
-    if (!nav) return;
-    nav.classList.toggle('is-scrolled', window.scrollY > 8);
-  };
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
+  /* ---------- Hero graphic ----------
+     Each dot is one detection. Detections start out randomly scattered and
+     settle into two-path interference fringes across the canvas. Seeded, so
+     the picture is the same on every visit. */
+  var canvas = document.getElementById('fringes');
+  if (canvas && canvas.getContext) {
+    var drawnWidth = 0, drawnHeight = 0;
+    var drawFringes = function () {
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      if (!w || !h || (w === drawnWidth && h === drawnHeight)) return;
+      drawnWidth = w;
+      drawnHeight = h;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      var ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+      ctx.fillStyle = getComputedStyle(canvas).color;
 
-  /* ---------- Scroll reveal ---------- */
-  var reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && reveals.length) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
+      var seed = 1705;
+      var random = function () { // Park–Miller generator
+        seed = seed * 16807 % 2147483647;
+        return seed / 2147483647;
+      };
+      var spacing = Math.max(44, Math.min(w, h) / 7);
+      var attempts = Math.round(w * h / 14);
+      for (var i = 0; i < attempts; i++) {
+        var x = random(), y = random() * h, keep = random(), size = random();
+        var order = Math.min(1, Math.max(0, (x - 0.12) / 0.5)); // 0 = noise, 1 = fringes
+        var bend = 0.22 * h * (x - 1) * (x - 1);
+        var wave = Math.pow(Math.cos(Math.PI * (y - h / 2 + bend) / spacing), 2);
+        var density = 0.06 + 0.22 * x;
+        var chance = density * (1 - order) + order * 0.75 * Math.pow(wave, 1.6);
+        if (keep < chance * Math.min(1, x * 3)) {
+          ctx.beginPath();
+          ctx.arc(x * w, y, 0.9 + size * 1.3, 0, 2 * Math.PI);
+          ctx.fill();
         }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    };
+    drawFringes();
+    window.addEventListener('resize', drawFringes);
   }
 
   /* ---------- Active nav link (scroll spy) ---------- */
