@@ -1,31 +1,36 @@
 # Joe Heffer
 
-> Senior Research Data Engineer at the University of Sheffield (IT Services), and physicist by background. Builds research software and data pipelines across health, environmental, and genomic data, with a focus on FAIR principles, reproducible workflows, and the responsible use of AI/ML in research.
+> Senior Research Data Engineer at the University of Sheffield (IT Services), and physicist by background, focused on practical, responsible AI for research. Builds agentic AI workflows, secure on-premises AI services for sensitive data, and FAIR, reproducible data pipelines across health, environmental, and genomic science.
 
 This is a personal CV and portfolio site at https://heffer.info/. It is a single static HTML page — no login, no client-side rendering required to read the content. Section anchors below link into that page.
 
 ## Profile
 
-- [About](https://heffer.info/#about): Background, current focus, and toolkit (Python, R, SQL, Linux, Git, AI/ML, data pipelines, HPC).
+- [About](https://heffer.info/#about): Background, focus on practical AI for research, and toolkit (Agentic AI, AI/ML, Python, SQL, R, data pipelines, FAIR data, HPC, Linux, Git).
+- [AI for Research](https://heffer.info/#ai): Agentic FAIR workflows, on-premises AI services for sensitive data, conferences, talks, and reading groups.
 - [Experience](https://heffer.info/#experience): Career timeline — Senior Research Data Engineer at Sheffield (2020–present), Analytics Developer in financial services (2017–2020), PhD in Physics at Liverpool (2013–2017, atom interferometry), MPhys at Manchester (2008–2013).
 - [CV (PDF)](https://heffer.info/assets/cv.pdf): Downloadable CV.
+
+## AI for research
+
+- [Putting an agentic AI data assistant to the test: lessons from a Sheffield workshop](https://www.rd-alliance.org/news/putting-an-agentic-ai-data-assistant-to-the-test-lessons-from-a-sheffield-workshop/): Research Data Alliance blog post (December 2026) on lessons from testing an alpha version of the Data Director agentic AI assistant at a Sheffield N8 Data Stewards Network workshop.
+- [AI for Research Days 2026](https://sites.google.com/sheffield.ac.uk/ai-research-day/): Programme lead and co-organiser for the University of Sheffield's two-day AI for Research conference with the Centre for Machine Intelligence, Dell Technologies, and NVIDIA.
+- [Automatic Transcription: Building a Safe, On-Premises Service for Sensitive Research Data](https://doi.org/10.5281/zenodo.22234723): Talk on Scriber, an open-source, on-premises OpenAI Whisper transcription service for sensitive research audio.
+- [Data Director Agentic AI Blueprint](https://doi.org/10.15497/RDA00157): Contributor to the endorsed Research Data Alliance open specification for agentic AI tools supporting FAIR data management.
+- [Data Director Agent](https://github.com/data-director-agent/data-director): Contributor to the open-source reference implementation of the Data Director Blueprint.
+- [AI Solutions for Research Support](https://newsrcg.blogspot.com/2025/10/ai-solutions-for-research-support.html): Cross-university workshop on practical AI tools and workflows for research support.
+- [Research Agents Reading Group](https://github.com/EdwinB12/Agents-Reading-Group): Session lead for a fortnightly reading group on agentic AI papers and tooling for research.
+- [Shef.AI community profile](https://shef-ai.github.io/single-profile.html?user=joe-heffer): Sheffield AI community profile.
 
 ## Selected projects
 
 - [SORT Online](https://casestudiesrcg.blogspot.com/2026/02/supporting-nhs-research-readiness-with.html): Platform built with NHS England for healthcare organisations to self-assess research readiness.
-- [FAIR² for Research Software](https://fair2-for-research-software.github.io/Documentation/): Training course on documenting research software.
-- [Music AI task scheduling](https://casestudiesrcg.blogspot.com/2022/11/asynchronous-task-scheduling-for-music.html): Async ML task scheduling for a music-generation web app (Svelte, Django REST Framework, Celery).
+- [FAIR² for Research Software](https://fair2-for-research-software.github.io/Documentation/): Training course on documenting and sharing reproducible research software.
+- [Music AI task scheduling](https://casestudiesrcg.blogspot.com/2022/11/asynchronous-task-scheduling-for-music.html): Async ML inference task scheduling for a music-generation web app (Svelte, Django REST Framework, Celery).
 - [Urban Flows Observatory](https://github.com/urban-flows/data-logger-server): Data engineering for a citywide environmental sensor network.
 - [AIRBODS](https://casestudiesrcg.blogspot.com/2021/11/supporting-airborne-infection-research.html): Data pipelines for airborne SARS-CoV-2 transmission research.
-- [CUREd+ Research Database](https://n8cir.org.uk/case-studies/research-data-steward/joe-heffer/): Linked NHS hospital, mental health and ambulance service records.
+- [CUREd+ Research Database](https://n8cir.org.uk/case-studies/research-data-steward/joe-heffer/): Linked NHS hospital, mental health and ambulance service records in a Secure Data Environment.
 - [COG-UK genomics pipeline](https://casestudiesrcg.blogspot.com/2021/02/coronavirus-pandemic-helping-national.html): Software architecture and testing for a SARS-CoV-2 Nanopore sequencing pipeline.
-
-## AI & research community
-
-- [AI for Research Day 2026](https://sites.google.com/sheffield.ac.uk/ai-research-day/): Programme lead for the Centre for Machine Intelligence's annual conference.
-- [Data Director Agentic AI Blueprint](https://www.rd-alliance.org/groups/data-director-agentic-ai-blueprint/activity/): Research Data Alliance working group on agentic AI for FAIR data management.
-- [Research Agents Reading Group](https://github.com/EdwinB12/Agents-Reading-Group): Fortnightly reading group on agentic AI tools and research.
-- [Shef.AI community profile](https://shef-ai.github.io/single-profile.html?user=joe-heffer): Sheffield AI community profile.
 
 ## Contact
 
