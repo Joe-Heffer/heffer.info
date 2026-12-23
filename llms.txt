@@ -13,6 +13,7 @@ This is a personal CV and portfolio site at https://heffer.info/. It is a single
 
 ## AI for research
 
+- [Putting an agentic AI data assistant to the test: lessons from a Sheffield workshop](https://www.rd-alliance.org/news/putting-an-agentic-ai-data-assistant-to-the-test-lessons-from-a-sheffield-workshop/): Research Data Alliance blog post (December 2026) on lessons from testing an alpha version of the Data Director agentic AI assistant at a Sheffield N8 Data Stewards Network workshop.
 - [AI for Research Days 2026](https://sites.google.com/sheffield.ac.uk/ai-research-day/): Programme lead and co-organiser for the University of Sheffield's two-day AI for Research conference with the Centre for Machine Intelligence, Dell Technologies, and NVIDIA.
 - [Automatic Transcription: Building a Safe, On-Premises Service for Sensitive Research Data](https://doi.org/10.5281/zenodo.22234723): Talk on Scriber, an open-source, on-premises OpenAI Whisper transcription service for sensitive research audio.
 - [Data Director Agentic AI Blueprint](https://doi.org/10.15497/RDA00157): Contributor to the endorsed Research Data Alliance open specification for agentic AI tools supporting FAIR data management.
