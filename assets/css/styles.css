@@ -189,7 +189,16 @@ abbr[title] { text-decoration: underline dotted; text-underline-offset: .2em; }
   letter-spacing: -.035em;
   margin-bottom: 1.75rem;
 }
-.hero__title span { display: block; }
+.hero__title > span { display: block; }
+.hero__cred {
+  display: inline;
+  font-size: clamp(1.15rem, 2vw, 1.75rem);
+  font-weight: 600;
+  font-stretch: 100%;
+  letter-spacing: .03em;
+  color: var(--brand-2);
+  white-space: nowrap;
+}
 .hero__role { font-size: clamp(1.3rem, 2.4vw, 1.75rem); font-weight: 650; line-height: 1.25; margin-bottom: .6rem; }
 .hero__tagline { max-width: 38ch; font-size: clamp(1.06rem, 1.5vw, 1.2rem); margin-bottom: 2rem; }
 
@@ -395,7 +404,8 @@ abbr[title] { text-decoration: underline dotted; text-underline-offset: .2em; }
   .card:first-child :is(.card__year, .card__desc, .card__tags, .card__link), .footer__note { color: #111; }
   .hero { min-height: 0; padding: 0 0 1rem; }
   .hero__title { font-size: 40pt; }
-  .hero__title span { display: inline; }
+  .hero__title > span { display: inline; }
+  .hero__cred { font-size: 16pt; color: #333; }
   .section { padding-block: 1.25rem; }
   .section__head { margin-bottom: 1rem; break-after: avoid; }
   .container { max-width: none; padding-inline: 0; }
