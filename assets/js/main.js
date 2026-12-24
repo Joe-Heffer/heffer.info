@@ -114,7 +114,19 @@
     };
 
     var ALPHAS = [0.35, 0.62, 0.85, 1.0];
+    var buckets = [[], [], [], []];
+    var lastFrame = 0;
+    var FRAME_INTERVAL = 1000 / 30;
     var drawFrame = function (now) {
+      if (lastFrame && now - lastFrame < FRAME_INTERVAL) {
+        if (isVisible && !document.hidden && !reducedMotion.matches) {
+          rafId = requestAnimationFrame(drawFrame);
+        } else {
+          rafId = 0;
+        }
+        return;
+      }
+      lastFrame = now;
       if (!startTime) startTime = now;
       var t = (now - startTime) * 0.001;
 
@@ -129,8 +141,11 @@
       ctx.clearRect(0, 0, w, h);
       ctx.fillStyle = dotColor;
 
-      // Batch dots into four opacity buckets to keep rendering to 4 draw calls.
-      var buckets = [[], [], [], []];
+      // Reuse opacity buckets to avoid per-frame allocations and keep rendering to 4 draw calls.
+      buckets[0].length = 0;
+      buckets[1].length = 0;
+      buckets[2].length = 0;
+      buckets[3].length = 0;
       var hasPointer = pointer.strength > 0.005;
       var radiusSq = 150 * 150;
 
@@ -177,8 +192,7 @@
         ctx.beginPath();
         for (var j = 0; j < list.length; j += 3) {
           var bx = list[j], by = list[j + 1], br = list[j + 2];
-          ctx.moveTo(bx + br, by);
-          ctx.arc(bx, by, br, 0, TWO_PI);
+          ctx.rect(bx - br, by - br, br * 2, br * 2);
         }
         ctx.fill();
       }
