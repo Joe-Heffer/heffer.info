@@ -1,4 +1,4 @@
-# Joe Heffer
+# Dr Joe Heffer
 
 > Senior Research Data Engineer at the University of Sheffield (IT Services), and physicist by background, focused on practical, responsible AI for research. Builds agentic AI workflows, secure on-premises AI services for sensitive data, and FAIR, reproducible data pipelines across health, environmental, and genomic science.
 
