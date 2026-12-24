@@ -17,7 +17,7 @@ This is a personal CV and portfolio site at https://heffer.info/. It is a single
 - [AI for Research Days 2026](https://sites.google.com/sheffield.ac.uk/ai-research-day/): Programme lead and co-organiser for the University of Sheffield's two-day AI for Research conference with the Centre for Machine Intelligence, Dell Technologies, and NVIDIA.
 - [Automatic Transcription: Building a Safe, On-Premises Service for Sensitive Research Data](https://doi.org/10.5281/zenodo.22234723): Talk on Scriber, an open-source, on-premises OpenAI Whisper transcription service for sensitive research audio.
 - [Data Director Agentic AI Blueprint](https://doi.org/10.15497/RDA00157): Contributor to the endorsed Research Data Alliance open specification for agentic AI tools supporting FAIR data management.
-- [Data Director Agent](https://github.com/data-director-agent/data-director): Contributor to the open-source reference implementation of the Data Director Blueprint.
+- [Data Director Agent](https://github.com/data-director-agent/data-director): Principal developer of the open-source reference implementation of the Data Director Blueprint.
 - [AI Solutions for Research Support](https://newsrcg.blogspot.com/2025/10/ai-solutions-for-research-support.html): Cross-university workshop on practical AI tools and workflows for research support.
 - [Research Agents Reading Group](https://github.com/EdwinB12/Agents-Reading-Group): Session lead for a fortnightly reading group on agentic AI papers and tooling for research.
 - [Shef.AI community profile](https://shef-ai.github.io/single-profile.html?user=joe-heffer): Sheffield AI community profile.
