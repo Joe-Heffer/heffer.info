@@ -11,9 +11,17 @@
   /* ---------- Theme toggle (persisted) ---------- */
   var themeToggle = document.getElementById('themeToggle');
   if (themeToggle) {
+    var syncThemeLabel = function () {
+      var isDark = root.getAttribute('data-theme') === 'dark';
+      var label = isDark ? 'Switch to light theme' : 'Switch to dark theme';
+      themeToggle.setAttribute('aria-label', label);
+      themeToggle.setAttribute('title', label);
+    };
+    syncThemeLabel();
     themeToggle.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
+      syncThemeLabel();
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
@@ -22,21 +30,25 @@
   var nav = document.getElementById('nav');
   var navToggle = document.getElementById('navToggle');
   if (nav && navToggle) {
-    var closeNav = function () {
+    var closeNav = function (restoreFocus) {
+      if (!nav.classList.contains('is-open')) return;
       nav.classList.remove('is-open');
+      document.body.classList.remove('nav-open');
       navToggle.setAttribute('aria-expanded', 'false');
+      if (restoreFocus) navToggle.focus();
     };
     navToggle.addEventListener('click', function () {
       var open = nav.classList.toggle('is-open');
+      document.body.classList.toggle('nav-open', open);
       navToggle.setAttribute('aria-expanded', String(open));
     });
     // Close the menu after choosing a link.
     nav.querySelectorAll('.nav__links a').forEach(function (a) {
-      a.addEventListener('click', closeNav);
+      a.addEventListener('click', function () { closeNav(false); });
     });
-    // Close on Escape.
+    // Close on Escape and return focus to toggle.
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closeNav();
+      if (e.key === 'Escape') closeNav(true);
     });
   }
 
@@ -271,14 +283,18 @@
   if ('IntersectionObserver' in window && sections.length) {
     var setActive = function (id) {
       links.forEach(function (l) {
-        l.classList.toggle('is-active', l.getAttribute('href') === '#' + id);
+        l.classList.toggle('is-active', Boolean(id) && l.getAttribute('href') === '#' + id);
       });
     };
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) setActive(entry.target.id);
+        if (entry.isIntersecting) {
+          setActive(entry.target.id || '');
+        }
       });
     }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    var heroEl = document.querySelector('.hero');
+    if (heroEl) spy.observe(heroEl);
     sections.forEach(function (s) { spy.observe(s); });
   }
 

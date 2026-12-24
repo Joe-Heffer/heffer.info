@@ -104,7 +104,7 @@
         <span class="nav__name">Joe Heffer</span>
       </a>
 
-      <nav class="nav__links" aria-label="Primary">
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#ai">AI for Research</a>
         <a href="#projects">Projects</a>
@@ -134,7 +134,7 @@
         </button>
 
         <button class="nav__toggle" id="navToggle" type="button"
-                aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+                aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -227,6 +227,7 @@
               <li><span>Focus</span><strong>AI for Research &amp; Data Engineering</strong></li>
               <li><span>Education</span><strong>PhD Physics, University of Liverpool</strong></li>
               <li><span>Status</span><strong>Open to collaboration</strong></li>
+              <li><span>CV</span><strong><a class="facts__link" href="assets/cv.pdf" download>Download PDF <span aria-hidden="true">→</span></a></strong></li>
             </ul>
           </aside>
         </div>
@@ -249,34 +250,34 @@
           discipline get started with AI safely and effectively:
         </p>
 
+        <h3 class="ai__subhead">Flagship work &amp; talks</h3>
         <ul class="ai-list">
           <li class="ai-list__item">
-            <span class="ai-list__role">Author</span>
+            <span class="ai-list__role">Author · 2026</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://www.rd-alliance.org/news/putting-an-agentic-ai-data-assistant-to-the-test-lessons-from-a-sheffield-workshop/" target="_blank" rel="noopener noreferrer">
                   Putting an agentic AI data assistant to the test: lessons from a Sheffield workshop
                 </a>
-              </h3>
+              </h4>
               <p>
                 Research Data Alliance blog post (December 2026) sharing candid lessons from testing an alpha
                 version of the Data Director agentic AI assistant with researchers and research technical
                 professionals at a Sheffield N8 Data Stewards Network workshop &mdash; from promising uses like
                 data management plan pre-review to where agents stumble on funder context and why humans must
                 stay in control of sensitive data decisions.
-                <a href="https://www.rd-alliance.org/news/putting-an-agentic-ai-data-assistant-to-the-test-lessons-from-a-sheffield-workshop/" target="_blank" rel="noopener noreferrer">Read on RDA<span aria-hidden="true"> →</span></a>
               </p>
             </div>
           </li>
 
           <li class="ai-list__item">
-            <span class="ai-list__role">Programme lead &amp; co-organiser</span>
+            <span class="ai-list__role">Programme lead &amp; co-organiser · 2026</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://sites.google.com/sheffield.ac.uk/ai-research-day/" target="_blank" rel="noopener noreferrer">
                   AI for Research Days 2026
                 </a>
-              </h3>
+              </h4>
               <p>
                 Led the programme and co-organised this two-day conference (1&ndash;2 October 2026) with the
                 Centre for Machine Intelligence, Dell Technologies, and NVIDIA under the theme
@@ -290,37 +291,19 @@
           </li>
 
           <li class="ai-list__item">
-            <span class="ai-list__role">Speaker</span>
+            <span class="ai-list__role">Speaker · 2026</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://doi.org/10.5281/zenodo.22234723" target="_blank" rel="noopener noreferrer">
                   Automatic Transcription: Building a Safe, On-Premises Service for Sensitive Research Data
                 </a>
-              </h3>
+              </h4>
               <p>
                 Talk on delivering Scriber, an open-source, on-premises transcription service running OpenAI
                 Whisper on university infrastructure so sensitive research audio never leaves institutional
                 systems. Researchers drop files into Research Storage and collect transcripts there. Covers
                 taking an AI prototype from support tickets to a production service, including information
                 security review, user testing, and helpdesk integration.
-                <a href="https://doi.org/10.5281/zenodo.22234723" target="_blank" rel="noopener noreferrer">View on Zenodo<span aria-hidden="true"> →</span></a>
-              </p>
-            </div>
-          </li>
-
-          <li class="ai-list__item">
-            <span class="ai-list__role">Contributor</span>
-            <div class="ai-list__body">
-              <h3 class="ai-list__title">
-                <a href="https://doi.org/10.15497/RDA00157" target="_blank" rel="noopener noreferrer">
-                  Data Director Agentic AI Blueprint
-                </a>
-              </h3>
-              <p>
-                Contributed to this endorsed Research Data Alliance working group output: an open community
-                specification for agentic AI systems that assist researchers in managing, documenting, and
-                sharing data according to FAIR principles.
-                <a href="https://doi.org/10.15497/RDA00157" target="_blank" rel="noopener noreferrer">Read the blueprint<span aria-hidden="true"> →</span></a>
               </p>
             </div>
           </li>
@@ -328,28 +311,46 @@
           <li class="ai-list__item">
             <span class="ai-list__role">Principal developer</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://github.com/data-director-agent/data-director" target="_blank" rel="noopener noreferrer">
                   Data Director Agent
                 </a>
-              </h3>
+              </h4>
               <p>
                 Open-source reference implementation of the Data Director Blueprint, translating the community
                 specification into a working agentic AI tool that helps researchers apply FAIR data practices
                 in day-to-day workflows.
-                <a href="https://github.com/data-director-agent/data-director" target="_blank" rel="noopener noreferrer">View the project on GitHub<span aria-hidden="true"> →</span></a>
+              </p>
+            </div>
+          </li>
+        </ul>
+
+        <h3 class="ai__subhead">Community &amp; standards</h3>
+        <ul class="ai-list">
+          <li class="ai-list__item">
+            <span class="ai-list__role">Contributor</span>
+            <div class="ai-list__body">
+              <h4 class="ai-list__title">
+                <a href="https://doi.org/10.15497/RDA00157" target="_blank" rel="noopener noreferrer">
+                  Data Director Agentic AI Blueprint
+                </a>
+              </h4>
+              <p>
+                Contributed to this endorsed Research Data Alliance working group output: an open community
+                specification for agentic AI systems that assist researchers in managing, documenting, and
+                sharing data according to FAIR principles.
               </p>
             </div>
           </li>
 
           <li class="ai-list__item">
-            <span class="ai-list__role">Organiser</span>
+            <span class="ai-list__role">Organiser · 2025</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://newsrcg.blogspot.com/2025/10/ai-solutions-for-research-support.html" target="_blank" rel="noopener noreferrer">
                   AI Solutions for Research Support
                 </a>
-              </h3>
+              </h4>
               <p>
                 Organised a cross-university workshop bringing together researchers and research support staff
                 to explore practical AI tools, governance, and workflows for research support teams.
@@ -360,11 +361,11 @@
           <li class="ai-list__item">
             <span class="ai-list__role">Session lead</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://github.com/EdwinB12/Agents-Reading-Group" target="_blank" rel="noopener noreferrer">
                   Research Agents Reading Group
                 </a>
-              </h3>
+              </h4>
               <p>
                 Fortnightly reading group examining agentic AI papers and practical tooling for research.
                 Sessions cover secure runtimes for autonomous agents, AI-assisted hypothesis generation,
@@ -376,11 +377,11 @@
           <li class="ai-list__item">
             <span class="ai-list__role">Member</span>
             <div class="ai-list__body">
-              <h3 class="ai-list__title">
+              <h4 class="ai-list__title">
                 <a href="https://sheffield.ac.uk/machine-intelligence/events" target="_blank" rel="noopener noreferrer">
                   Shef.AI Community &amp; Centre for Machine Intelligence Town Halls
                 </a>
-              </h3>
+              </h4>
               <p>
                 Active participant in Sheffield's AI community, exchanging ideas with researchers applying
                 machine learning and AI across healthcare, education, manufacturing, and the sciences.
@@ -496,7 +497,7 @@
             <ul class="card__tags">
               <li>Python</li><li>Data Pipelines</li><li>Sensor Networks</li>
             </ul>
-            <a class="card__link" href="https://github.com/urban-flows/data-logger-server" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub">
+            <a class="card__link" href="https://github.com/urban-flows/data-logger-server" target="_blank" rel="noopener noreferrer" aria-label="View Urban Flows Observatory on GitHub">
               GitHub <span aria-hidden="true">→</span>
             </a>
           </article>
@@ -536,7 +537,7 @@
             <ul class="card__tags">
               <li>SQL</li><li>R</li><li>Secure Data Environment</li>
             </ul>
-            <a class="card__link" href="https://n8cir.org.uk/case-studies/research-data-steward/joe-heffer/" target="_blank" rel="noopener noreferrer" aria-label="Read the case study">
+            <a class="card__link" href="https://n8cir.org.uk/case-studies/research-data-steward/joe-heffer/" target="_blank" rel="noopener noreferrer" aria-label="Read the CUREd+ Research Database case study">
               Case study <span aria-hidden="true">→</span>
             </a>
           </article>
@@ -669,6 +670,10 @@
               loading="lazy">
               Loading…
             </iframe>
+            <p class="contact__fallback">
+              Prefer not to use the embedded form?
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfeV8oL4LqM-h-E5A3QnIrckP7bcM_HCn5IJ2QtkZK4o6SVzg/viewform" target="_blank" rel="noopener noreferrer">Open it in a new tab <span aria-hidden="true">→</span></a>
+            </p>
           </div>
 
           <ul class="contact__links">
