@@ -26,6 +26,7 @@ This is a personal CV and portfolio site at https://heffer.info/. It is a single
 
 - [SORT Online](https://casestudiesrcg.blogspot.com/2026/02/supporting-nhs-research-readiness-with.html): Platform built with NHS England for healthcare organisations to self-assess research readiness.
 - [Data Standardisation](https://hdruklearn.org/courses/course-v1:HDRUK+DS001+2024): Self-paced HDR UK training course on data standards, harmonisation, and reproducible workflows in health research.
+- [BoneDVC.INSIGNEO](https://casestudiesrcg.blogspot.com/2025/06/bonedvcinsigneo-case-study.html): Ongoing support (from 2026) for an online Digital Volume Correlation service on the Stanage HPC cluster for 3D bone deformation analysis.
 - [FAIR² for Research Software](https://fair2-for-research-software.github.io/Documentation/): Training course on documenting and sharing reproducible research software.
 - [Music AI task scheduling](https://casestudiesrcg.blogspot.com/2022/11/asynchronous-task-scheduling-for-music.html): Async ML inference task scheduling for a music-generation web app (Svelte, Django REST Framework, Celery).
 - [Urban Flows Observatory](https://github.com/urban-flows/data-logger-server): Data engineering for a citywide environmental sensor network.
