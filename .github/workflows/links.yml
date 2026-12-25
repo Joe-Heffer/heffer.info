@@ -25,6 +25,7 @@ jobs:
             --retry-wait-time 5
             --timeout 30
             --accept 200..=299,403,429
+            --root-dir ${{ github.workspace }}
             --exclude '^https://heffer\.info/'
             --exclude '^https?://(www\.)?linkedin\.com/'
             index.html 404.html llms.txt README.md
