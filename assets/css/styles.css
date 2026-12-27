@@ -220,6 +220,10 @@ body.nav-open { overflow: hidden; }
 .btn--ghost { background: var(--brand-1); border-color: #fff; color: #fff; }
 .btn--ghost:hover { background: #fff; color: #2a0b14; }
 
+.hero__profiles { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 1.25rem 0 0; padding: 0; }
+.hero__profiles a { display: flex; align-items: center; gap: .5rem; min-height: 44px; font-weight: 600; }
+.hero__profiles a:hover { text-decoration: underline; text-underline-offset: .3em; }
+
 /* ---------- Sections ---------- */
 .section { padding-block: var(--space); }
 .section--alt { background: var(--bg-alt); }
@@ -408,7 +412,7 @@ img.contact__ico { width: 20px; height: 20px; }
 
   body { font-size: 10.5pt; }
 
-  .nav, .hero__fringes, .hero__cta, .footer__top, .contact__form, .skip-link { display: none !important; }
+  .nav, .hero__fringes, .hero__cta, .hero__profiles, .footer__top, .contact__form, .skip-link { display: none !important; }
 
   .hero, .card:first-child, .footer { background: none; color: #111; }
   .card:first-child :is(.card__year, .card__desc, .card__tags, .card__link), .footer__note { color: #111; }
