@@ -323,6 +323,8 @@ body.nav-open { overflow: hidden; }
 .contact__links a:hover { color: var(--accent); }
 .contact__ico { display: grid; color: var(--accent); }
 .contact__ico svg { width: 20px; height: 20px; }
+.contact__orcid { overflow-wrap: anywhere; }
+img.contact__ico { width: 20px; height: 20px; }
 
 /* ---------- Footer ---------- */
 .footer { background: var(--brand-3); color: #fff; padding-block: 2rem; }
